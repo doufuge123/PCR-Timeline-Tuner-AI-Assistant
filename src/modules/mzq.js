@@ -13,11 +13,12 @@
 
 const { spawn, execFile } = require('child_process');
 const path = require('path');
+const os = require('os');
 const http = require('http');
 const fs = require('fs');
 
 // 默认摸轴器目录（可改，见 README）
-const DEFAULT_MZQ_DIR = 'C:/Users/qq114/Desktop/软件/PCRCalculator-2.11.1-win-x64/2.11.1';
+const DEFAULT_MZQ_DIR = require('path').join(require('os').homedir(), 'Desktop', '软件', 'PCRCalculator-2.11.1-win-x64', '2.11.1');
 const MZQ_EXE = 'PCRGuildCalculator.exe';
 const SERVER_EXE = 'PCRCalculatorServer.exe';
 

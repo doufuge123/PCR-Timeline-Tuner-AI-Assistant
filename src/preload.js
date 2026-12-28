@@ -70,6 +70,7 @@ contextBridge.exposeInMainWorld('api', {
   frameAnalyzeOptimize: (opts) => ipcRenderer.invoke('frame:analyzeOptimize', opts),
 
   // ---- 通用 ----
+  homeDir: require('os').homedir(),
   getState: () => ipcRenderer.invoke('app:getState'),
   openPath: (p) => ipcRenderer.invoke('app:openPath', p),
   onMainError: (cb) => ipcRenderer.on('app:mainError', (e, msg) => cb(msg)),

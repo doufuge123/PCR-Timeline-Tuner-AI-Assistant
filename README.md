@@ -1,4 +1,8 @@
-# PCR 摸轴器 AI 助手（可二次开发框架）
+# PCR Timeline Tuner AI Assistant（PCR 摸轴器 AI 助手）
+
+> 英文名：**PCR Timeline Tuner AI Assistant** · 仓库 `pcr-timeline-tuner-ai`
+
+一个连接 **PCR 摸轴器**、外接 **AI（DeepSeek / 本地 Ollama）** 的白色桌面程序。可二次开发框架。
 
 一个连接 **PCR 摸轴器**、外接 **AI（DeepSeek / 本地 Ollama）** 的白色桌面程序。
 核心定位：**方便二次开发** —— 代码模块化、接口清晰、注释充分，pcrtool 作者可以在此基础上二次添加创作。
@@ -156,7 +160,7 @@ const OPENAI_COMPAT = {
 
 ### 4. 摸轴器路径
 
-默认：`C:/Users/qq114/Desktop/软件/PCRCalculator-2.11.1-win-x64/2.11.1`
+默认：`<你的用户目录>/Desktop/软件/PCRCalculator-2.11.1-win-x64/2.11.1`（主目录自动推导，例 `C://Users//你//Desktop//...`）
 可在界面「摸轴器目录」输入框修改。
 
 ## 运行与打包

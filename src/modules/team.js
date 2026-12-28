@@ -13,8 +13,9 @@
 
 const fs = require('fs');
 const path = require('path');
+const os = require('os');
 
-const DEFAULT_MZQ_DIR = 'C:/Users/qq114/Desktop/软件/PCRCalculator-2.11.1-win-x64/2.11.1';
+const DEFAULT_MZQ_DIR = require('path').join(require('os').homedir(), 'Desktop', '软件', 'PCRCalculator-2.11.1-win-x64', '2.11.1');
 
 // ============ 全满练度默认值（对齐之前做轴时的满练度标准） ============
 // 全局（PlayerSetting 层）

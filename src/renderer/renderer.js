@@ -188,14 +188,16 @@ $('btnOpenAxis').addEventListener('click', async () => {
 });
 
 // ---- 预设轴库：内置常用轴（xlsx 路径）快速载入 ----
+// 路径基于当前用户主目录（<home>/Desktop/软件/pcr脚本/），不写死用户名。
+const PRESET_DIR = ((window.api && window.api.homeDir) || '').replace(/\\/g, '/') + '/Desktop/软件/pcr脚本';
 const PRESET_AXES = [
-  { label: 'D3 库露露·卯月·水银·似似花·梦狐 — 35102w（SET轴初版）', path: 'C:/Users/qq114/Desktop/软件/pcr脚本/D3-库露露卯月水银似似花梦狐-35102w.xlsx' },
-  { label: 'D3 库露露·卯月·水银·似似花·梦狐 — 33635w（真实时序）', path: 'C:/Users/qq114/Desktop/软件/pcr脚本/D3-库露露卯月水银似似花梦狐-33635w-真实时序.xlsx' },
-  { label: 'D3 库露露·卯月·水银·似似花·梦狐 — 34595w（真实时序）', path: 'C:/Users/qq114/Desktop/软件/pcr脚本/D3-库露露卯月水银似似花梦狐-34595w-真实时序.xlsx' },
-  { label: 'D3 库露露·卯月·水银·似似花·梦狐 — 优化稳定连点轴', path: 'C:/Users/qq114/Desktop/软件/pcr脚本/D3-库露露卯月水银似似花梦狐-优化稳定连点轴.xlsx' },
-  { label: 'D3 库露露·卯月·水银·似似花·梦狐 — 优化连点轴错开1帧', path: 'C:/Users/qq114/Desktop/软件/pcr脚本/D3-库露露卯月水银似似花梦狐-优化连点轴错开1帧.xlsx' },
-  { label: 'D3 库露露·卯月·水银·似似花·梦狐 — 优化连点轴错开5帧', path: 'C:/Users/qq114/Desktop/软件/pcr脚本/D3-库露露卯月水银似似花梦狐-优化连点轴错开5帧.xlsx' },
-];
+  { label: 'D3 库露露·卯月·水银·似似花·梦狐 — 35102w（SET轴初版）', file: 'D3-库露露卯月水银似似花梦狐-35102w.xlsx' },
+  { label: 'D3 库露露·卯月·水银·似似花·梦狐 — 33635w（真实时序）', file: 'D3-库露露卯月水银似似花梦狐-33635w-真实时序.xlsx' },
+  { label: 'D3 库露露·卯月·水银·似似花·梦狐 — 34595w（真实时序）', file: 'D3-库露露卯月水银似似花梦狐-34595w-真实时序.xlsx' },
+  { label: 'D3 库露露·卯月·水银·似似花·梦狐 — 优化稳定连点轴', file: 'D3-库露露卯月水银似似花梦狐-优化稳定连点轴.xlsx' },
+  { label: 'D3 库露露·卯月·水银·似似花·梦狐 — 优化连点轴错开1帧', file: 'D3-库露露卯月水银似似花梦狐-优化连点轴错开1帧.xlsx' },
+  { label: 'D3 库露露·卯月·水银·似似花·梦狐 — 优化连点轴错开5帧', file: 'D3-库露露卯月水银似似花梦狐-优化连点轴错开5帧.xlsx' },
+].map((x) => ({ label: x.label, path: PRESET_DIR + '/' + x.file }));
 
 function initPresetAxes() {
   const sel = $('presetAxis');
