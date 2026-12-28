@@ -1,0 +1,30 @@
+{
+  "name": "pcr-mzq-ai",
+  "version": "0.1.1",
+  "description": "PCR 摸轴器 AI 助手 —— 可二次开发框架。连接摸轴器 + 外接 AI(DeepSeek/Ollama)，白色界面。",
+  "main": "src/main.js",
+  "author": "WorkBuddy",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.0.0"
+  },
+  "build": {
+    "appId": "com.pcr.mzqai",
+    "productName": "PCR摸轴器AI助手",
+    "electronDist": "node_modules/electron/dist",
+    "files": [
+      "src/**/*",
+      "scripts/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "build/icon.ico"
+    }
+  }
+}

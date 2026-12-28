@@ -1,0 +1,17 @@
+# 依赖与构建产物（不上传到仓库）
+node_modules/
+dist/
+out/
+*.log
+*.lnk
+
+# WorkBuddy 本地记忆/临时文件
+.workbuddy/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时测试脚本
+_smoke*.js
+_*_test.js
